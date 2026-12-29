@@ -43,7 +43,8 @@ Zifferblatt. Kommt er öfter vor, verliert er seine Funktion.
 
 Weil Farbe als Gliederung fehlt, übernehmen das andere Mittel: sehr große Überschriften,
 schwarze Schrift für die Aussage und graue für die Erläuterung, ganze Abschnitte in Schwarz
-oder Hellgrau, lange Erklärungen zum Aufklappen (`<details>`).
+oder Hellgrau, lange Erklärungen zum Aufklappen (`<details>`). Ausnahme: Der Text direkt
+unter der Hauptüberschrift steht ganz in Schwarz und ist stattdessen in zwei Spalten geteilt.
 
 Zusammensetzungen mit „KI-“ stehen in `<span class="nb">`, damit die Zeile nicht nach dem
 Bindestrich umbricht.
@@ -69,7 +70,7 @@ Einblend-Effekte bleiben aus. Neuen Hash erzeugen:
 python3 -c "import hashlib,base64,re,sys; s=re.search(r'<script>(.*?)</script>', open('index.html',encoding='utf-8').read(), re.S).group(1); print('sha256-'+base64.b64encode(hashlib.sha256(s.encode()).digest()).decode())"
 ```
 
-**Die Cache-Stempel.** `/css/site.css?v=8`, `/js/site.js?v=8`, `/js/reveal.js?v=2`,
+**Die Cache-Stempel.** `/css/site.css?v=9`, `/js/site.js?v=8`, `/js/reveal.js?v=2`,
 `/js/danke.js?v=3`. Nach einer Änderung die Zahl in allen HTML-Dateien erhöhen, die sie
 einbinden, sonst sehen wiederkehrende Besucher die alte Fassung.
 

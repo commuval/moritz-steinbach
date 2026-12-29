@@ -95,8 +95,9 @@ details[open] > summary .plus{transform:rotate(45deg)}
 .hero{padding-top:clamp(28px,2.6vw,38px);padding-bottom:clamp(40px,3.6vw,52px)}
 .hero-in{display:flex;flex-wrap:wrap;align-items:stretch;gap:40px clamp(40px,7vw,104px);margin-top:clamp(28px,3vw,44px)}
 .hero-text{flex:1.2 1 400px;min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:44px}
-.hero-lead{font-size:clamp(21px,2vw,29px);line-height:1.32;letter-spacing:-0.022em;margin-bottom:36px}
-.hero-lead strong{font-weight:400}
+/* ganz in Schwarz, geteilt durch zwei Spalten: links die Lage des Besuchers, rechts das Angebot */
+.hero-lead{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:24px clamp(28px,2.8vw,40px);margin-bottom:36px;color:var(--schwarz);font-size:clamp(19px,1.6vw,23px);line-height:1.36;letter-spacing:-0.018em}
+.hero-lead p{margin:0;padding-top:14px;border-top:2px solid var(--schwarz)}
 .hero-note{margin-top:14px;font-size:16px}
 .fakten{font-size:16px;line-height:1.45}
 .fakten li{padding:11px 0;border-top:1px solid var(--linie)}
