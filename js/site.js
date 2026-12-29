@@ -197,9 +197,22 @@
     }
   }
 
+  /* ── Sprachwechsel ────────────────────────────────────────────────
+     Kampagnen-Parameter wandern beim Wechsel zwischen Deutsch und
+     Englisch mit, sonst wäre eine Buchung keiner Anzeige zuzuordnen. */
+  function initSprachlinks() {
+    var suche = window.location.search;
+    if (!suche) return;
+    var links = document.querySelectorAll('a[data-sprache]');
+    Array.prototype.forEach.call(links, function (a) {
+      a.setAttribute('href', a.getAttribute('href').split('?')[0] + suche);
+    });
+  }
+
   function init() {
     initConsent();
     initBookingLinks();
+    initSprachlinks();
     initKalender();
     initMeldungen();
   }

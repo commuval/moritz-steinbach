@@ -9,9 +9,9 @@
   window.__rv = 1;
 
   var GRUPPEN = [
-    '.sect > .narrow', '.ref-split-l', '.satz', '.these', '.bsp-text', '.balken > *',
-    '.ax', '.bio-block', '.kurz', '.ref-card', '.auch-liste > div',
-    '.faq', '.close-text', '.close-side', '.logo-band'
+    '.logo-band', '.kopf', '.lage', '.these', '.zifferblatt', '.zeiten > div',
+    '.auch-liste > div', '.schritt', '.person > *', '.bio', '.ref-kopf', '.ref',
+    '.faq-spalte', '.close-in > *'
   ];
 
   var zaehler = new Map();
