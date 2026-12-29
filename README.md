@@ -8,7 +8,8 @@ davor hängt Cloudflare als Proxy für DNS und TLS. Wichtig: GitHub Pages wertet
 `_headers` **nicht** aus — die Security-Header und die Cache-Regeln darin sind derzeit
 wirkungslos. Sie stehen hier als Vorlage: entweder als Response-Header-Transformationsregel
 in Cloudflare eintragen oder das Projekt auf Cloudflare Pages umziehen, wo `_headers`
-direkt greift.
+direkt greift. Ändert sich das Hosting, muss Punkt 2 der Datenschutzerklärung in beiden
+Sprachen mit geändert werden.
 
 ## Dateien
 
@@ -68,7 +69,7 @@ Einblend-Effekte bleiben aus. Neuen Hash erzeugen:
 python3 -c "import hashlib,base64,re,sys; s=re.search(r'<script>(.*?)</script>', open('index.html',encoding='utf-8').read(), re.S).group(1); print('sha256-'+base64.b64encode(hashlib.sha256(s.encode()).digest()).decode())"
 ```
 
-**Die Cache-Stempel.** `/css/site.css?v=7`, `/js/site.js?v=8`, `/js/reveal.js?v=2`,
+**Die Cache-Stempel.** `/css/site.css?v=8`, `/js/site.js?v=8`, `/js/reveal.js?v=2`,
 `/js/danke.js?v=3`. Nach einer Änderung die Zahl in allen HTML-Dateien erhöhen, die sie
 einbinden, sonst sehen wiederkehrende Besucher die alte Fassung.
 
@@ -86,7 +87,6 @@ python3 -m http.server 8000
 
 ## Offen
 
-- Die Datenschutzerklärung juristisch prüfen lassen. Sie nennt unter Punkt 2 Cloudflare
-  Pages als Hoster, ausgeliefert wird über GitHub Pages.
+- Impressum und Datenschutzerklärung juristisch prüfen lassen.
 - Calendly kennt nur eine Sprache je Termin-Typ. Für ein englisches Buchungsfenster braucht
   es einen zweiten Termin-Typ und dessen Adresse in `en/index.html`.
