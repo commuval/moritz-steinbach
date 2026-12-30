@@ -57,7 +57,9 @@ Startseiten. Der Umschalter DE/EN ist ein normaler Link; `js/site.js` hängt vor
 Kampagnen-Parameter an. Es gibt keine automatische Weiterleitung nach Browsersprache.
 Rechtlich maßgeblich sind die deutschen Fassungen von Impressum und Datenschutzerklärung.
 
-Die Angebote heißen auf Englisch: Initial assessment, AI Kick-off, AI Roadmap, Implementation.
+Die Angebote heißen auf Englisch: Initial assessment, AI Kick-off, One process, up and running
+(Ein Ablauf bis zum Betrieb), AI Roadmap. Die letzten beiden sind Alternativen und stehen
+deshalb beide unter Schritt 3. Preise und Dauer kommen auch in den häufigen Fragen vor.
 
 ## Zwei Dinge, die beim Ändern leicht kaputtgehen
 
